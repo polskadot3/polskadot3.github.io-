@@ -4,12 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel &amp; Pinceau</title>
-<style>
-body { background:#2b1a4a; font-family:Verdana,sans-serif; margin:0; padding:12px; }
-#site { max-width:800px; margin:0 auto; background:#fffbe6; border:3px solid #000; box-shadow:6px 6px 0 #000; }
-h1 { margin:0; padding:18px; text-align:center; color:#fff; font-family:"Comic Sans MS",cursive; text-shadow:3px 3px 0 #000; background:linear-gradient(#ff3399,#3300cc); border-bottom:3px solid #000; }
-.contenu { padding:15px; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="site">
